@@ -1,0 +1,19 @@
+ERROR:root:Report generation failed
+Traceback (most recent call last):
+  File "c:\Users\AANKHEIN\OneDrive\Desktop\unit_5\.py", line 9, in <module>
+    with source.open("r", newline="", encoding="utf-8") as f:
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AANKHEIN\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'input\\topics.csv'
+ERROR:root:Report generation failed
+Traceback (most recent call last):
+  File "C:\Users\AANKHEIN\OneDrive\Desktop\unit_5\.py", line 9, in <module>
+    with source.open("r", newline="", encoding="utf-8") as f:
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AANKHEIN\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'input\\topics.csv'
+INFO:root:Report generated with 0 topics
