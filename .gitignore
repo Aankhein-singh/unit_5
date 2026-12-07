@@ -1,0 +1,16 @@
+# Secrets & Environment
+.env
+venv/
+unit4_env/
+__pycache__/
+
+# Local Database & Logs
+*.db
+*.log
+
+# Extra Scratch Files
+import *.py
+importsqlite*.py
+sqlite3.2.py
+.py
+
